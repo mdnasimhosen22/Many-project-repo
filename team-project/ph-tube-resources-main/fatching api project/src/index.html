@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NASIM || HOSEN</title>
+    <link href="./output.css" rel="stylesheet" />
+
+    <!--  Tailwind CSS CDN -->
+    <!-- <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script> -->
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- google font  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Just+Me+Again+Down+Here&family=Manrope:wght@200..800&family=Shadows+Into+Light&family=Sora:wght@100..800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav class="flex justify-between w-[80%] mx-auto py-5 border-b-2">
+      <div class="logo flex gap-3">
+        <div class="icon">
+          <a href="#" class="text-2xl">
+            <i class="fa-brands fa-google-play"></i>
+          </a>
+        </div>
+        <div class="text">
+          <h2 class="text-red-600 font-extrabold text-2xl cursor-pointer">
+            PH <span class="text-black font-bold text-2xl">Tube</span>
+          </h2>
+        </div>
+      </div>
+
+      <div
+        class="flex justify-center items-center navButton bg-gray-300 rounded-[5px] w-[140px] h-[40px] hover:text-white hover:bg-green-600 cursor-pointer"
+      >
+        <button class="bt text-[18px] font-medium">Sort by view</button>
+      </div>
+      <div
+        class="flex justify-center items-center navButton bg-red-600 rounded-[5px] w-[80px] h-[40px] hover:bg-green-600 cursor-pointer"
+      >
+        <button class="bt text-white text-[18px] font-normal cursor-pointer">
+          Blog
+        </button>
+      </div>
+    </nav>
+
+    <!-- button section  -->
+    <section>
+      <div id="btn_categories" class=" flex justify-center gap-4 py-5">
+        <div class="btn1">
+          <button
+            class="capitalize text-[16px] font-medium text-white bg-red-700 w-[50px] h-8 rounded-[8px] cursor-pointer hover:bg-green-600"
+          >
+            all
+          </button>
+        </div>
+      </div>
+    </section>
+    <!-- hero section  -->
+    <main>
+      <section
+        id="card_container"
+        class="w-11/12 mx-auto grid gap-5 grid-cols-1 md:grid-cols-2 lg:grid-cols-4 py-10"
+      ></section>
+    </main>
+
+    <script src="./App/index.js"></script>
+  </body>
+</html>

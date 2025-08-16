@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PH-Tube</title>
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+
+  <!-- Navbar শুরু -->
+  <nav class="flex items-center justify-between px-6 py-4 bg-white border-b-2">
+    <!-- Logo -->
+    <div>
+      <!-- <img src="assets/logo.png" alt="PH Tube Logo" class="h-10"> -->
+    </div>
+
+    <!-- সার্চ ইনপুট ও বাটন -->
+    <div class="flex items-center gap-2">
+      <input id="search-input" type="text" placeholder="Search here..." class="border px-4 py-2 rounded">
+      <button onclick="handleSearch()" class="bg-blue-500 text-white px-4 py-2 rounded">Search</button>
+    </div>
+
+    <!-- Sort Button -->
+    <button id="sort-btn" class="bg-gray-700 text-white px-4 py-2 rounded">Sort by Views</button>
+  </nav>
+  <!-- Navbar শেষ -->
+
+  <!-- ক্যাটেগরি সেকশন শুরু -->
+  <section id="category-section" class="flex justify-center flex-wrap gap-4 p-4"></section>
+
+  <!-- ভিডিও কার্ড সেকশন শুরু -->
+  <section id="video-section" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 p-6"></section>
+
+  <!-- Modal (ডিটেইলস দেখানোর জন্য) -->
+  <div id="video-modal" class="hidden fixed inset-0 bg-black bg-opacity-50 flex justify-center items-center z-50">
+    <div class="bg-white p-6 rounded-lg max-w-lg w-full">
+      <button onclick="closeModal()" class="float-right text-red-500">X</button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <!-- স্ক্রিপ্ট -->
+  <script src="./App/index.js"></script>
+</body>
+</html>
